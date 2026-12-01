@@ -1,4 +1,4 @@
-# 🌐 Security Justification for Access Control Lists (ACLs)
+# Implementation Access Control Lists (ACLs)
 
 ![Cybersecurity](https://img.shields.io/badge/Field-Cybersecurity-blue)
 ![Topic](https://img.shields.io/badge/Topic-Network%20Security-green)
